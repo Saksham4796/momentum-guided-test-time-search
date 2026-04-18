@@ -43,7 +43,7 @@ Test an OpenAI-compatible endpoint:
 
 ```bash
 export OPENAI_API_KEY="<your_api_key>"
-export OPENAI_BASE_URL="http://192.154.241.225:3000/v1"
+export OPENAI_BASE_URL="url"
 python3 test.py --model gpt-4o-mini
 ```
 
