@@ -1,0 +1,4 @@
+Problem ID,Algorithm,Correctness (1/0),Wall-Clock Time (seconds),Total Tokens Generated,Peak Memory Usage (MB),Predicted Answer,Ground Truth,Score,Error
+0,baseline_tot,0,12.287,134,987.69,104,18,1.0,
+0,momentum_search,0,17.8288,177,1017.67,120,18,1.0,
+0,mcts,0,16.8792,474,1074.61,480,18,1.0,
